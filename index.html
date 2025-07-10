@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passing Variables</title>
+
+  <meta name="description" content="John Hoysa, a front-end developer based in Austin texas." />
+  <meta name="keywords" content="front-end developer, HTML, CSS, JS, and CMS Integration" />
+  <meta name="robots" content="index, follow" />
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta name="language" content="English" />
+  <meta property="og:title" content="John Hoysa" />
+  <meta property="og:image" content="https://johnhoysa.com/assets/images/john-hoysa.jpg" />
+  <meta property="og:site_name" content="John Hoysa" />
+  <meta property="og:description" content="John Hoysa, a front-end developer based in Austin texas." />
+
+  <link href="./dist/css/styles.css" rel="stylesheet" />
+  <link rel="icon" type="image/x-icon" href="./assets/images/favicon.ico" />
+</head>
+
+<body class="static p-24 text-base text-white font-primary bg-dirt">
+
+
+
+  <main class="mt-4">
+    <div class="mt-4">
+      <p>Current Temp in Austin is: <span id="atxTemp"></span></p>
+      <p id="atxMessage"></p>
+    </div>
+
+    <!-- Projects -->
+    <div id="projects" class="container max-w-lg px-8 mx-auto lg:px-16 lg:mt-36 mt-28">
+      <section>
+        <div class="animate-heading">
+          <h2 class="text-3xl lg:text-5xl md:text-4xl text-primary">
+            Projects
+          </h2>
+          <p class="mt-4 text-xl lg:w-1/2">
+            Here’s a collection of projects I’ve worked on over the years. Each
+            project reflects a bit of what I've learned, built, and enjoyed
+            along the way.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 gap-12 mt-6 lg:grid-cols-2">
+          <div class="mt-8 project-card">
+            <img class="rounded-2xl aspect-[16/9] lazy-load min-w-full" src="./assets/images/lazyload.jpg" alt="Expedia Group
+              screenshot" data-image="./assets/images/project-images/expedia.jpg" />
+            <h3 class="mt-4 text-2xl lg:text-3xl text-primary">Expedia</h3>
+            <p class="mt-2 text-sm leading-6 text-primary">
+              HTML, CSS, TypeScript, Adobe Experience Manager
+            </p>
+            <p class="mt-4 text-base">
+              I maintained and optimized the Partner and Escapia marketing sites
+              in Adobe Experience Manager (AEM), focusing on performance,
+              usability, and authoring flexibility. I created the ui.frontend
+              module for the Escapia site to help streamline the use of a shared
+              component library across multiple AEM instances, collaborated on
+              service pack updates, and enhanced grid systems for more dynamic
+              content layouts. I also implemented event listeners to support
+              analytics efforts with real-time user engagement data.
+            </p>
+          </div>
+          <div class="mt-8 project-card">
+            <img class="rounded-2xl aspect-[16/9] lazy-load min-w-full" src="./assets/images/lazyload.jpg"
+              data-image="./assets/images/project-images/bat-logo.jpg" alt="British American Tabacoo Logo" />
+            <h3 class="mt-4 text-2xl lg:text-3xl text-primary">
+              British American Tobacco
+            </h3>
+            <p class="mt-2 text-sm leading-6 text-primary">
+              HTML, CSS, JS, Adobe Experience Manager, Magento
+            </p>
+            <p class="mt-4">
+              I worked with Adobe Experience Manager (AEM) and Magento to build
+              accessible, high-performing websites for multinational markets. My
+              work included developing reusable components and forms,
+              integrating product and user data via GraphQL, and supporting
+              localization efforts. I also created internal documentation and
+              style guides to help ensure consistency and maintainability across
+              teams and platforms.
+            </p>
+          </div>
+          <div class="mt-8 project-card">
+            <img class="rounded-2xl aspect-[16/9] lazy-load min-w-full" src="./assets/images/lazyload.jpg"
+              data-image="./assets/images/project-images/nescafe-dolce-gusto.jpg"
+              alt="NesCafe Dolce Gusto screenshot" />
+            <h3 class="mt-4 text-2xl lg:text-3xl text-primary">
+              Nescafé Dolce Gusto
+            </h3>
+            <p class="mt-2 text-sm leading-6 text-primary">
+              HTML, CSS, JS, Magento
+            </p>
+            <p class="mt-4">
+              I worked with Magento to develop and enhance websites for Nescafé
+              Dolce Gusto’s international markets. My contributions included
+              building and refining category and product landing pages,
+              resolving translation and layout issues, and installing and
+              styling plugins to ensure a consistent and user-friendly
+              experience across international markets.
+            </p>
+          </div>
+          <div class="mt-8 project-card">
+            <img class="rounded-2xl aspect-[16/9] lazy-load min-w-full" src="./assets/images/lazyload.jpg"
+              data-image="./assets/images/project-images/macsales.jpg" alt="MacSales screenshot" />
+            <h3 class="mt-4 text-2xl lg:text-3xl text-primary">MacSales</h3>
+            <p class="mt-2 text-sm leading-6 text-primary">
+              HTML, CSS, JS, Craft CMS
+            </p>
+            <p class="mt-4">
+              I led the redevelopment and integration of the eCommerce site into
+              Craft CMS, ensuring consistency in design and brand messaging
+              across the platform. I built single-page web applications for both
+              the Used Macs Configurator and My Upgrades sections, leveraging
+              in-house APIs for dynamic functionality. Additionally, I
+              implemented a custom page builder using the Neo plugin, empowering
+              the marketing team to quickly create and manage content with ease.
+            </p>
+          </div>
+          <div class="mt-8 project-card">
+            <img class="rounded-2xl aspect-[16/9] lazy-load min-w-full" src="./assets/images/lazyload.jpg"
+              data-image="./assets/images/project-images/esc13.jpg" alt="ESC 13 screenshot" />
+            <h3 class="mt-4 text-2xl lg:text-3xl text-primary">ESC 13</h3>
+            <p class="mt-2 text-sm leading-6 text-primary">
+              HTML, CSS, JS, ExpressionEngine CMS
+            </p>
+            <p class="mt-4">
+              At ESC 13 I built and maintained the organizations primary site
+              and directed the web development project life cycle. One of my
+              favorite projects was developing a video commenting web app for
+              the video department. This tool significantly reduced the time
+              required for video editing by streamlining feedback and
+              collaboration. Another standout project was building an online
+              conference platform. This platform featured registration, profile
+              and networking capabilities, live video streaming, and user
+              commenting, creating an engaging virtual experience.
+            </p>
+          </div>
+          <div class="mt-8 project-card">
+            <img class="rounded-2xl aspect-[16/9] lazy-load min-w-full" src="./assets/images/lazyload.jpg"
+              data-image="./assets/images/project-images/parent-companion.jpg" alt="Parent Companion screenshot" />
+            <h3 class="mt-4 text-2xl lg:text-3xl text-primary">
+              The Parent Companion
+            </h3>
+            <p class="mt-2 text-sm leading-6 text-primary">
+              HTML, CSS, JavaScript, ExpressionEngine CMS
+            </p>
+            <p class="mt-4">
+              During my time at ESC 13, I had the privilege of developing the
+              Parent Companion site. It was created for parents to help register
+              their children with diagnosed or suspected disabilities to Texas
+              schools. What stands out most about this project is the incredible
+              passion and commitment from the volunteers. Their personal stories
+              resonated with our team, offering the insights we needed to create
+              a successful and user-friendly site to help parents along their
+              journey.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- About -->
+    <div id="about" class="-mb-px bg-bottom bg-repeat-x bg-contain mt-36 bg-footer-trees">
+      <section class="container max-w-lg px-8 mx-auto lg:px-16 lg:mt-36 mt-28">
+        <div class="grid grid-cols-6 gap-6 mt-6">
+          <div class="col-span-6 lg:col-span-3 md:col-span-4 lg:col-start-2 md:col-start-2">
+            <h2 class="text-3xl lg:text-5xl md:text-4xl text-primary">About</h2>
+            <p class="mt-4">
+              I am a front-end developer with a background in creating
+              responsive websites, components, content management systems, and
+              ecommerce development. I thrive on collaboration with product
+              owners, stakeholders, backend developers, and creatives to
+              transform ideas into reality, deliver impactful results, and
+              ensure sustainable product management.
+            </p>
+
+            <p class="mt-4">
+              Recently, much of my development time has been focused on
+              JavaScript, TypeScript, Adobe Experience Manager, and Craft CMS.
+              I've also kept up with tools and libraries such as Vite, React,
+              Svelte, Vue, Storybook, and Tailwind CSS.
+            </p>
+
+            <p class="mt-4">
+              Outside of work, I enjoy spending time with my family, biking
+              around town, and restoring my classic truck. Cycling has become
+              something more than a hobby, and I'm always looking forward to my
+              next adventure. I'm also excited to volunteer again at the Central
+              Texas Showdown in late October, a bike camping race through the
+              beautiful Texas Hill Country.
+            </p>
+            <p class="text-2xl text-white">
+              <a class="flex mt-8 group" href="./assets/John-Hoysa-Resume-2025.pdf">
+                Download my resume
+                <img class="ml-2 fill-primary group-hover:animate-pulse" src="./assets/images/icons/arrow.svg" alt=""
+                  width="24px" height="24px" aria-hidden="true" /></a>
+            </p>
+          </div>
+          <div class="col-span-6 mt-8 lg:col-span-2 lg:self-end lg:justify-self-start justify-self-center lg:mt-0">
+            <img class="w-40" src="./assets/images/site/john-hoysa-about.png" width="100%" height="auto"
+              alt="Image of John Hoysa" />
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+
+  <<<<<<< Updated upstream <footer class="pt-20 bg-black">
+    <div class="grid max-w-lg grid-cols-6 gap-6 px-8 pb-8 mx-auto lg:px-16 mt-36">
+      <section class="col-span-6 lg:col-span-2">
+        <h2 class="text-5xl text-primary">Ready to work together?</h2>
+
+        <a class="flex mt-8 text-2xl group" href="mailto:johnhoysa@gmail.com?subject=Ready to work together!">
+          Send me an email
+          <img class="ml-2 fill-primary group-hover:animate-pulse" src="./assets/images/icons/arrow.svg" alt=""
+            width="24px" height="24px" aria-hidden="true" />
+        </a>
+      </section>
+
+      <section class="flex flex-col col-span-6 mt-16 lg:col-span-4 lg:place-items-end lg:items-end lg:justify-end">
+        <img class="" src="./assets/images/site/john-hoysa-logo.svg" alt="Logo" width="152px" height="32px"
+          alt="John Hoysa" />
+        <ul id="navSocialFooter" class="flex items-center mt-6 mb-2 gap-3 md:hidden">
+          <li class="rounded-full p-2 flex justify-center items-center w-8 h-8">
+            <a href="https://www.linkedin.com/in/johnhoysa">
+              <img src="./assets/images/icons/linkedin.svg" alt="LinkedIn" width="24px" height="24px" />
+            </a>
+          </li>
+          <li class="rounded-full p-2 flex justify-center items-center w-8 h-8">
+            <a href="https://github.com/johnhoysa/">
+              <img src="./assets/images/icons/github.svg" alt="GitHub" width="24px" height="24px" />
+            </a>
+          </li>
+          <li class="rounded-full p-2 flex justify-center items-center w-8 h-8">
+            <a href="mailto:johnhoysa@gmail.com?subject=Correspondence From Site">
+              <img src="./assets/images/icons/email.svg" alt="Email" width="24px" height="24px" /></a>
+          </li>
+        </ul>
+        <!-- <p class="mt-4 text-sm">
+          © 2024 The
+          <a href="https://www.jeffmcallister.com/">Design Standard LLC. | Jeff McAllister</a>. All Rights Reserved.
+        </p> -->
+      </section>
+    </div>
+    </footer>
+    =======
+    >>>>>>> Stashed changes
+    =======
+    </main>
+
+
+    >>>>>>> Stashed changes
+    <script src="./dist/js/index.js"></script>
+</body>
+
+</html>
