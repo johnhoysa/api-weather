@@ -1,6 +1,8 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
 import ViteRestart from 'vite-plugin-restart';
 
-export default ({ command }) => ({
+export default defineConfig({
     build: {
         outDir: './dist/',
         emptyOutDir: true,
@@ -9,7 +11,7 @@ export default ({ command }) => ({
         minify: 'esbuild',
         rollupOptions: {
             input: {
-                index: './src/main.js',
+                index: './index.html',
             },
             output: {
                 // Customize the output directory structure
@@ -40,6 +42,7 @@ export default ({ command }) => ({
         strictPort: true
     },
     plugins: [
+        react(),
         ViteRestart({
             reload: [
                 'index.html'
